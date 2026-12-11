@@ -358,9 +358,6 @@ Todos comparten la contraseña inicial definida por el equipo; cada uno la cambi
 | Docentes | Cada docente con su correo institucional (p. ej. `gneuta@unibosque.com`); la lista está en *Usuarios y roles* |
 | Administración | `admin@unibosque.com` |
 
-> [!WARNING]
-> El sitio es público: después de la sustentación cambie las contraseñas, sobre todo la del administrador y la de
-> coordinación.
 
 ## Correr el proyecto en local
 
